@@ -1,0 +1,28 @@
+#What is Pike
+Pike是Storm上的一个SQL解决方案，就像Hive之于Hadoop，它能够将SQL语句翻译成Storm Topology, 支持从Kafka、RabbitMQ、本地文件等数据源读取数据，根据SQL语义进行实时统计，支持滑动窗口和跳动窗口两种语义，并将结果保存到不同的目的地，比如SQL Server、MySQL、HDFS、HBase、Redis等,同时提供API方便自定义数据源和目的地。Storm本身没有提供SQL接口，在进行实时统计时，基于Storm原生API进行编程是极其繁琐和易于出错，门槛高，效率低下，对此，Pike根据SQL语义自动构建topology，快速满足经常变化地实时数据需求。
+
+#Pike SQL语法
+    SET PikeOption
+    WITHPERIOD PeriodExpression
+    SELECT [TOP number] 
+    [DISTINCT] select_expr, select_expr, ...
+    FROM table_reference
+    [WHERE where_condition]
+    [GROUP BY col_list]
+    [ORDER BY col_list]
+
+#UDF
+    
+#How it works?
+Pike的SQL语法解析部分是基于[JSqlParser](https://github.com/JSQLParser), pike SQL对标准SQL进行了简单扩展，添加了支持实时统计的语法，解析生成逻辑执行计划后，基于storm trident生成物理执行计划。
+
+#Examples
+    set pike.output.targets.default='sqlserverbulk.cl_calc_client_error_5m'; 
+    withperiod 5m 
+    select output(dt(5*60)) as dt， errortype, count(distinct userid) as uv
+    from dol_error 
+    group by errortype 
+
+#Installation
+
+#ToDo
