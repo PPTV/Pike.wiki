@@ -29,4 +29,6 @@ Pike的SQL语法解析部分是基于[JSqlParser](https://github.com/JSQLParser)
 
 #Installation
 
+[安装步骤](https://github.com/PPTV/Pike/wiki/Installation)
+      
 #ToDo
