@@ -16,12 +16,16 @@ Pike是Storm上的一个SQL解决方案，就像Hive之于Hadoop，它能够将S
 #How it works?
 Pike的SQL语法解析部分是基于[JSqlParser](https://github.com/JSQLParser), pike SQL对标准SQL进行了简单扩展，添加了支持实时统计的语法，解析生成逻辑执行计划后，基于storm trident生成物理执行计划。
 
-#Examples
-    set pike.output.targets.default='sqlserverbulk.cl_calc_client_error_5m'; 
-    withperiod 5m 
-    select output(dt(5*60)) as dt， errortype, count(distinct userid) as uv
-    from dol_error 
-    group by errortype 
+#Usage
+- CLI
+
+        set pike.output.targets.default='sqlserverbulk.cl_calc_client_error_5m';
+        withperiod 5m 
+        select output(dt(5*60)) as dt， errortype, count(distinct userid) as uv
+        from dol_error 
+        group by errortype 
+
+- API
 
 #Installation
 
