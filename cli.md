@@ -33,5 +33,10 @@ pike提供了各种选项查看提交的sql和topology
     -tridentgraph             compile SQL and generate storm trident plan, display the graph, no submit
 
 example:
-    
-     pike -exec -e "set pike.output.targets.default='sqlserverbulk.realtime_vv'; withperiod 5m select output(dt(5*60)) as dt, channel, count(1) from dol_smart"
+
+    pike -exec -e "set pike.output.targets.default='sqlserverbulk.cl_calc_client_error_5m';
+                   withperiod 5m 
+                   select output(dt(5*60)) as dt， errortype, count(distinct userid) as uv
+                   from dol_error 
+                   group by errortype"
+     
