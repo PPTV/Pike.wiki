@@ -23,8 +23,8 @@ pike提供了两种使用方式:
 
 - [API](https://github.com/PPTV/Pike/wiki/api)
 
-#Installation
+#Installation&Configuration
 
 [安装步骤](https://github.com/PPTV/Pike/wiki/Installation)
-      
+[安装步骤](https://github.com/PPTV/Pike/wiki/Configuration)      
 #ToDo
