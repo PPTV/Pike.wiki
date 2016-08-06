@@ -25,7 +25,7 @@ pike提供了两种使用方式:
 
 #Installation&Configuration
 
-[安装步骤](https://github.com/PPTV/Pike/wiki/Installation)
+   [安装步骤](https://github.com/PPTV/Pike/wiki/Installation)
 
-[配置](https://github.com/PPTV/Pike/wiki/Configuration)      
+   [配置](https://github.com/PPTV/Pike/wiki/Configuration)      
 #ToDo
