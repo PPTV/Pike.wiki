@@ -11,7 +11,7 @@ pike引用了其他第三方库，使用pike cli提交sql需要在storm集群每
      PIKE_CONF_DIR:/usr/local/pike/conf
 
 
-3. 将PIKE_HOME、PIKE_CONF_DIR添加至classpath中，在storm启动脚本get_classpath(extrajars)中添加
+3. 将PIKE_HOME、PIKE_CONF_DIR添加至classpath中，在storm启动脚本get_classpath(extrajars)方法中添加
 
       pike_home = os.environ.get("PIKE_HOME")
 
