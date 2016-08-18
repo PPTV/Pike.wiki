@@ -94,4 +94,4 @@ TextFileSpout一般用于本地调试，只有一个提供数据文件的配置
 |配置项         |说明   |
 |------------- |------|
 |pike.output.hbase.hbasekeys|作为hbase key的结果列，以逗号分隔|
-|pike.output.hbase.timestampkey|作为timestampe|
+|pike.output.hbase.timestampkey|作为timestamp的列|
