@@ -12,7 +12,9 @@ Pike是Storm上的一个SQL解决方案，就像Hive之于Hadoop，它能够将S
     [ORDER BY col_list]
 
 #UDF
-    
+pike实现了一些通用的UDF方便使用，比如count/sum/max等。
+- [UDF 列表](https://github.com/PPTV/Pike/wiki/udf)
+
 #How it works?
 Pike的SQL语法解析部分是基于[JSqlParser](https://github.com/JSQLParser), pike SQL对标准SQL进行了简单扩展，添加了支持实时统计的语法，解析生成逻辑执行计划后，基于storm trident生成物理执行计划。
 
