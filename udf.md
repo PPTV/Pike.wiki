@@ -95,6 +95,6 @@
 ##other
 |函数         |说明   |
 |-------------| -----|
-|size()||
-|explode()||
+|size(collection)|求长度|
+|explode(collection)|展开map或array|
 |dt()||
