@@ -78,9 +78,23 @@
 |-------------| -----|
 |CurPeriodBeginDate()|当前窗口开始日期|
 |CurPeriodEndDate()|当前窗口结束日期|
-|CurPeriodBeginDate()|当前窗口开始日期|
-|CurPeriodEndDate()|当前窗口结束日期|
-|CurPeriodBeginDate()|当前窗口开始日期|
-|CurPeriodEndDate()|当前窗口结束日期|
-|CurPeriodBeginDate()|当前窗口开始日期|
-|CurPeriodEndDate()|当前窗口结束日期|
+|CurPeriodBeginTime()|当前窗口开始时间|
+|CurPeriodEndTime()|当前窗口结束时间|
+|CurPeriodBeginLong()|当前窗口开始日期|
+|CurPeriodEndLong()|当前窗口结束日期|
+|CurDate()|当前日期|
+|CurTime()|当前时间|
+|Date_Format(date, format)|格式化日期|
+|hour(time)|取小时|
+|Minute(time)|取分钟|
+|Second(time)|取秒|
+|Time_Format(time, format)|格式化时间|
+|AddSeconds(time, sec)|增加时间|
+
+
+##other
+|函数         |说明   |
+|-------------| -----|
+|size()||
+|explode()||
+|dt()||
