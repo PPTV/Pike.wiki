@@ -23,11 +23,64 @@
 
 #BuiltinFunction
 
+##类型转换
 |函数         |说明   |
 |-------------| -----|
-|Convert(constant_expression, expression)|将expression结果转换成与constant_expression相同的类型|
-|Boolean(expression)|将expression结果转换成boolea类型|
-|Boolean(expression)|将expression结果转换成boolea类型|
-|Boolean(expression)|将expression结果转换成boolea类型|
-|Boolean(expression)|将expression结果转换成boolea类型|
-|Boolean(expression)|将expression结果转换成boolea类型|
+|convert(constant_expression, expression)|将expression结果转换成与constant_expression相同的类型|
+|boolean(expression)|将expression结果转换成boolea类型|
+|string(expression)|将expression结果转换成String类型|
+|str(expression)|同String|
+|byte(expression)|将expression结果转换成byte类型|
+|short(expression)|将expression结果转换成short类型|
+|int(expression)|将expression结果转换成int类型|
+|long(expression)|将expression结果转换成long类型|
+|float(expression)|将expression结果转换成float类型|
+|double(expression)|将expression结果转换成double类型|
+
+##取值
+|函数         |说明   |
+|-------------| -----|
+|mapget(map, key)|从map中获取key的值|
+|get(map, key)|同mapget|
+|getfield(str, n, separator)|以separator分隔str后取第n个元素|
+
+##字符串
+|函数         |说明   |
+|-------------| -----|
+|strequal(str1, str2)|比较俩个字符串是否相等|
+|strenotqual(str1, str2)|比较俩个字符串是否不相等|
+|strcompare(str1, str2)|比较两个字符串|
+|strlen(str)|求字符串长度|
+|strbeginwith(str, prefix)|判断字符串是否以指定字符开头|
+|strbeginwith(str, suffix)|判断字符串是否以指定字符结尾|
+|strisnullorempty(str)|判断字符串是否为空或空字符串|
+|strisnotempty(str)|判断字符串不为空串|
+|strleft(str, n)|取左边n个字符|
+|strindex(str, sub)|取子串位置|
+|strsub(str, begin, end)|取子串|
+|strlastindex(str, sub)|反向取子串位置|
+|concat(str1, str2)|连接两个字符串|
+|concattriple(str1, str2, str3)|连接三个字符串|
+
+##数学
+|函数         |说明   |
+|-------------| -----|
+|e()|返回自然E值|
+|pi()|返回π值|
+|abs(expression)|求绝对值|
+|ceil(expression)|按ceil求值|
+|floor(expression)|按floor求值|
+|roud(expression)|按四舍五入求值|
+|rand()|取随机数|
+
+##时间
+|函数         |说明   |
+|-------------| -----|
+|CurPeriodBeginDate()|当前窗口开始日期|
+|CurPeriodEndDate()|当前窗口结束日期|
+|CurPeriodBeginDate()|当前窗口开始日期|
+|CurPeriodEndDate()|当前窗口结束日期|
+|CurPeriodBeginDate()|当前窗口开始日期|
+|CurPeriodEndDate()|当前窗口结束日期|
+|CurPeriodBeginDate()|当前窗口开始日期|
+|CurPeriodEndDate()|当前窗口结束日期|
