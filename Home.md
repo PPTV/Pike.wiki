@@ -11,8 +11,10 @@ Pike是Storm上的一个SQL解决方案，就像Hive之于Hadoop，它能够将S
     [GROUP BY col_list]
     [ORDER BY col_list]
 
+    PeriodExpression: digital_num s|m|h
+
 #UDF
-pike实现了一些通用的UDF方便使用，比如count/sum/max等。
+pike实现了一些通用的UDF方便使用，比如count/sum/max以及move/accumulate等。
 - [UDF 列表](https://github.com/PPTV/Pike/wiki/udf)
 
 #How it works?
