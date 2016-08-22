@@ -17,8 +17,8 @@
 |max|求最大值|
 |min|求最小值|
 |avg|求平均值|
-|LinearCount||
-|LinearCountEx||
+|LinearCount(maxCardinality, expression)|使用linearcount算法求distinct count,基数不超过maxCardinality时误差低于1%|
+|LinearCountEx(bitMapBytes, epression)|指定位图大小，使用linearcount求distict count|
 |LoglogAdaptiveCount||
 
 #BuiltinFunction
@@ -90,6 +90,7 @@
 |Second(time)|取秒|
 |Time_Format(time, format)|格式化时间|
 |AddSeconds(time, sec)|增加时间|
+|dt()|同CurPeriodEndLong|
 
 
 ##other
@@ -97,4 +98,3 @@
 |-------------| -----|
 |size(collection)|求长度|
 |explode(collection)|展开map或array|
-|dt()||
