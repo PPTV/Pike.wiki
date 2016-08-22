@@ -17,9 +17,9 @@
 |max|求最大值|
 |min|求最小值|
 |avg|求平均值|
-|LinearCount(maxCardinality, expression)|使用linearcount算法求distinct count,基数不超过maxCardinality时误差低于1%|
-|LinearCountEx(bitMapBytes, epression)|指定位图大小，使用linearcount求distict count|
-|LoglogAdaptiveCount||
+|LinearCount(maxCardinality, expression)|使用linear count算法求distinct count,基数不超过maxCardinality时误差低于1%|
+|LinearCountEx(bitMapBytes, expression)|指定位图大小，使用linear count求distinct count|
+|LoglogAdaptiveCount(k, expression)|使用adaptive count算法求distinct count|
 
 #BuiltinFunction
 
