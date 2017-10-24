@@ -1,5 +1,5 @@
 #What is Pike
-Pike是Storm上的一个SQL解决方案，就像Hive之于Hadoop，它能够将SQL语句翻译成Storm Topology, 支持从Kafka、RabbitMQ、本地文件等数据源读取数据，根据SQL语义进行实时统计，支持普通窗口、滑动窗口和累计窗口三种窗口语义，并将结果保存到不同的目的地，比如SQL Server、MySQL、HDFS、HBase、Redis等,同时提供API方便自定义数据源和目的地。Storm本身没有提供SQL接口，在进行实时统计时，基于Storm原生API进行编程是极其繁琐和易于出错，门槛高，效率低下，对此，Pike根据SQL语义自动构建topology，快速满足经常变化地实时数据需求。
+Pike是Storm上的一个SQL解决方案，就像Hive之于Hadoop，它能够将SQL语句翻译成Storm Topology, 支持从Kafka、RabbitMQ、本地文件等数据源读取数据，根据SQL语义进行实时统计，支持跳动窗口、滑动窗口和累计窗口三种窗口语义，并将结果保存到不同的目的地，比如SQL Server、MySQL、HDFS、HBase、Redis等,同时提供API方便自定义数据源和目的地。Storm本身没有提供SQL接口，在进行实时统计时，基于Storm原生API进行编程是极其繁琐和易于出错，门槛高，效率低下，对此，Pike根据SQL语义自动构建topology，快速满足经常变化地实时数据需求。
 
 #Pike SQL语法
     SET PikeOption
