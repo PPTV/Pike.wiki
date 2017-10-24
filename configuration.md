@@ -71,6 +71,7 @@ TextFileSpout一般用于本地调试，只有一个提供数据文件的配置
 |pike.output.hdfs.compressed|是否才有zip格式压缩结果文件|
 
 ###JdbcOutput
+
 |配置项         |说明   |
 |------------- |------|
 |pike.output.jdbc.driverClassName|JDBC Driver类名|
