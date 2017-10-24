@@ -59,6 +59,7 @@ TextFileSpout一般用于本地调试，只有一个提供数据文件的配置
 
 
 ###HdfsOutput
+
 |配置项         |说明   |
 |------------- |------|
 |pike.output.hdfs.host|HDFS NameNode地址|
