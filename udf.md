@@ -5,21 +5,22 @@ PseudoFunction
 |if(condition, true_expression,false_expression)|if表达式|
 |output(constant_expression)|输出常量或常量表达式结果|
 |OUTPUTCTX()|必须在output内，输出当前时间|
-|move(period, aggregate_expression)|滑动窗口聚合最近period周期内数据|
-|accumulate(period, aggregate_expression)|在period周期内累计聚合数据|
+|move(period, aggregate_expression)|以输出窗口滑动，聚合最近period时间内数据,聚合窗口必须为滑动窗口倍数|
+|accumulate(period, aggregate_expression)|以输出窗口累加，累计聚合period时间内数据，累计窗口必须为输出窗口整数倍，每个累计周期过后从0开始累加|
 
 BuiltinAggregator
 
 |函数         |说明   |
 |-------------| -----|
-|count|计数|
+|count(distinct)|计数|
 |sum|求和|
 |max|求最大值|
 |min|求最小值|
 |avg|求平均值|
-|LinearCount(maxCardinality, expression)|使用linear count算法求distinct count,基数不超过maxCardinality时误差低于1%|
-|LinearCountEx(bitMapBytes, expression)|指定位图大小，使用linear count求distinct count|
-|LoglogAdaptiveCount(k, expression)|使用adaptive count算法求distinct count|
+|LinearCount(maxCardinality, expression)|使用LinearCount算法求distinct count的基数不超过maxCardinality，误差低于1%|
+|LinearCountEx(bitMapBytes, expression)|指定LinearCount算法的位图byte数组大小|
+|LoglogAdaptiveCount(k, expression)|指定LogLogAptiveCount算法桶的个数为1<<k, 哈希值二进制前k位为桶index|
+|HyperLoglogCount(k, expression)|指定HyperLoglogCount算法桶的个数为1<<k, 哈希值二进制前k位为桶index|
 
 BuiltinFunction
 
