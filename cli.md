@@ -38,5 +38,7 @@ example:
                    withperiod 5m 
                    select output(dt(5*60)) as dt， errortype, count(distinct userid) as uv
                    from dol_error 
-                   group by errortype"
+                   group by errortype" -n client_error_5m
+
+为方便调试，可使用 -local 指定用storm local模式以本地进程模拟运行，执行结果默认输出到控制台。
      
