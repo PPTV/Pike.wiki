@@ -24,6 +24,7 @@
 #BuiltinFunction
 
 ##类型转换
+
 |函数         |说明   |
 |-------------| -----|
 |convert(constant_expression, expression)|将expression结果转换成与constant_expression相同的类型|
@@ -38,6 +39,7 @@
 |double(expression)|将expression结果转换成double类型|
 
 ##取值
+
 |函数         |说明   |
 |-------------| -----|
 |mapget(map, key)|从map中获取key的值|
@@ -45,6 +47,7 @@
 |getfield(str, n, separator)|以separator分隔str后取第n个元素|
 
 ##字符串
+
 |函数         |说明   |
 |-------------| -----|
 |strequal(str1, str2)|比较俩个字符串是否相等|
@@ -63,6 +66,7 @@
 |concattriple(str1, str2, str3)|连接三个字符串|
 
 ##数学
+
 |函数         |说明   |
 |-------------| -----|
 |e()|返回自然E值|
@@ -74,6 +78,7 @@
 |rand()|取随机数|
 
 ##时间
+
 |函数         |说明   |
 |-------------| -----|
 |CurPeriodBeginDate()|当前窗口开始日期|
@@ -94,6 +99,7 @@
 
 
 ##other
+
 |函数         |说明   |
 |-------------| -----|
 |size(collection)|求长度|
