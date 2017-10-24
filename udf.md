@@ -1,4 +1,4 @@
-#PseudoFunction
+PseudoFunction
 
 |函数         |说明   |
 |-------------| -----|
@@ -8,7 +8,7 @@
 |move(period, aggregate_expression)|滑动窗口聚合最近period周期内数据|
 |accumulate(period, aggregate_expression)|在period周期内累计聚合数据|
 
-#BuiltinAggregator
+BuiltinAggregator
 
 |函数         |说明   |
 |-------------| -----|
@@ -21,9 +21,9 @@
 |LinearCountEx(bitMapBytes, expression)|指定位图大小，使用linear count求distinct count|
 |LoglogAdaptiveCount(k, expression)|使用adaptive count算法求distinct count|
 
-#BuiltinFunction
+BuiltinFunction
 
-##类型转换
+类型转换
 
 |函数         |说明   |
 |-------------| -----|
@@ -38,7 +38,7 @@
 |float(expression)|将expression结果转换成float类型|
 |double(expression)|将expression结果转换成double类型|
 
-##取值
+取值
 
 |函数         |说明   |
 |-------------| -----|
@@ -46,7 +46,7 @@
 |get(map, key)|同mapget|
 |getfield(str, n, separator)|以separator分隔str后取第n个元素|
 
-##字符串
+字符串
 
 |函数         |说明   |
 |-------------| -----|
@@ -65,7 +65,7 @@
 |concat(str1, str2)|连接两个字符串|
 |concattriple(str1, str2, str3)|连接三个字符串|
 
-##数学
+数学
 
 |函数         |说明   |
 |-------------| -----|
@@ -77,7 +77,7 @@
 |roud(expression)|按四舍五入求值|
 |rand()|取随机数|
 
-##时间
+时间
 
 |函数         |说明   |
 |-------------| -----|
@@ -98,7 +98,7 @@
 |dt()|同CurPeriodEndLong|
 
 
-##other
+other
 
 |函数         |说明   |
 |-------------| -----|
