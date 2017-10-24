@@ -3,12 +3,19 @@ Pike是Storm上的一个SQL解决方案，就像Hive之于Hadoop，它能够将S
 
 #Pike SQL语法
     SET PikeOption
+
     WITHPERIOD PeriodExpression
+
     SELECT [TOP number] 
+
     [DISTINCT] select_expr, select_expr, ...
+
     FROM table_reference
+
     [WHERE where_condition]
+
     [GROUP BY col_list]
+
     [ORDER BY col_list]
 
     PeriodExpression: digital_num s|m|h
