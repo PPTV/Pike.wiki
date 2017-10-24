@@ -10,6 +10,7 @@ pike的配置在$PIKE_CONF_DIR下，主要配置参数在pike.yaml中, pike配�
 |pike.spout.generator.class|产生PikeBatchSpout，实现com.pplive.pike.generator.ISpoutGenerator接口|
 |pike.output.first_period_output|是否统计第一个窗口的数据|
 
+
 在com.pplive.pike.generator包中pike提供了LocalTextFileSpoutGenerator产生TextFileSpout，KafkaSpoutGenerator产生KafkaSpout。
 
 TextFileSpout
