@@ -32,7 +32,7 @@ TextFileSpout一般用于本地调试，只有一个提供数据文件的配置
 |pike.spout.kafka.print_queuedata|是否打印queue中原始数据，方便调试|
 |pike.spout.kafka.print_emitdata|是否打印解析后即将传送给下游的数据，方便调试|
 |pike.spout.kafka.data.timeout.milliseconds|kafka消费者timeout时间|
-|pike.spout.kafka.check_topologyself_killed|检查topology是否已被kil|
+|pike.spout.kafka.check_topologyself_killed|检查topology是否已被kill|
 |pike.spout.kafka.check_killed.interval_seconds|检查topology的时间间隔|
 
 
