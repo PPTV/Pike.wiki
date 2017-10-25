@@ -29,7 +29,7 @@ pike实现了一些通用的UDF方便使用，比如count/sum/max以及move/accu
 
 # How it works?
 
-Pike的SQL语法解析部分是基于[JSqlParser](https://github.com/JSQLParser), pike SQL对标准SQL进行了简单扩展，添加了支持实时统计的语法，解析生成逻辑执行计划后，基于storm trident生成物理执行计划。
+Pike的SQL语法解析部分是基于[JSqlParser](https://github.com/PPTV/Pike-JSqlParser/tree/pike-jsqlparser-0.9), pike SQL对标准SQL进行了简单扩展，添加了支持实时统计的语法，解析生成逻辑执行计划后，基于storm trident生成物理执行计划。
 
 # Usage
 
