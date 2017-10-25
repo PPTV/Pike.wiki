@@ -24,7 +24,7 @@ Pike是Storm上的一个SQL解决方案，就像Hive之于Hadoop，它能够将S
 
 # UDF
 
-pike实现了一些通用的UDF，比如[类型转换](https://github.com/PPTV/Pike/wiki/udf#类型转换)、[字符串操作](https://github.com/PPTV/Pike/wiki/udf#字符串)、[数学计算](https://github.com/PPTV/Pike/wiki/udf#数学)等，用户也可方便实现自己的UDF;同时，pike同样实现了基于[窗口](https://github.com/PPTV/Pike/wiki/window)进行统计的UDAF,比如[count/sum/max/min/avg](https://github.com/PPTV/Pike/wiki/udf#builtinaggregator), 这些聚合函数也支持distinct计算；针对[count distinct](https://github.com/PPTV/Pike/wiki/count),实现了基于(hashmap、linercount、loglogadaptivecount、hyperloglogcount)[https://github.com/PPTV/Pike/wiki/udf#builtinaggregator]的去重统计;针对[滑动窗口](https://github.com/PPTV/Pike/wiki/window#滑动窗口)和[累计窗口](https://github.com/PPTV/Pike/wiki/window#累计窗口)语义，实现了move/accumulate函数，配合UDAF,可方便进行各种聚合统计。
+pike实现了一些通用的UDF，比如[类型转换](https://github.com/PPTV/Pike/wiki/udf#类型转换)、[字符串操作](https://github.com/PPTV/Pike/wiki/udf#字符串)、[数学计算](https://github.com/PPTV/Pike/wiki/udf#数学)等，用户也可方便实现自己的UDF;同时，pike同样实现了基于[窗口](https://github.com/PPTV/Pike/wiki/window)进行统计的UDAF,比如[count/sum/max/min/avg](https://github.com/PPTV/Pike/wiki/udf#builtinaggregator), 这些聚合函数也支持distinct计算；针对[count distinct](https://github.com/PPTV/Pike/wiki/count),实现了基于[hashmap、linercount、loglogadaptivecount、hyperloglogcount](https://github.com/PPTV/Pike/wiki/udf#builtinaggregator)的去重统计;针对[滑动窗口](https://github.com/PPTV/Pike/wiki/window#滑动窗口)和[累计窗口](https://github.com/PPTV/Pike/wiki/window#累计窗口)语义，实现了move/accumulate函数，配合UDAF,可方便进行各种聚合统计。
 
 - [UDF 列表](https://github.com/PPTV/Pike/wiki/udf)
 
