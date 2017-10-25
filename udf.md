@@ -1,4 +1,4 @@
-PseudoFunction
+## PseudoFunction
 
 |函数         |说明   |
 |-------------| -----|
@@ -8,7 +8,7 @@ PseudoFunction
 |move(period, aggregate_expression)|以输出窗口滑动，聚合最近period时间内数据,聚合窗口必须为滑动窗口倍数|
 |accumulate(period, aggregate_expression)|以输出窗口累加，累计聚合period时间内数据，累计窗口必须为输出窗口整数倍，每个累计周期过后从0开始累加|
 
-BuiltinAggregator
+## BuiltinAggregator
 
 |函数         |说明   |
 |-------------| -----|
@@ -22,9 +22,9 @@ BuiltinAggregator
 |LoglogAdaptiveCount(k, expression)|指定LogLogAptiveCount算法桶的个数为1<<k, 哈希值二进制前k位为桶index|
 |HyperLoglogCount(k, expression)|指定HyperLoglogCount算法桶的个数为1<<k, 哈希值二进制前k位为桶index|
 
-BuiltinFunction
+## BuiltinFunction
 
-类型转换
+### 类型转换
 
 |函数         |说明   |
 |-------------| -----|
@@ -39,7 +39,7 @@ BuiltinFunction
 |float(expression)|将expression结果转换成float类型|
 |double(expression)|将expression结果转换成double类型|
 
-取值
+### 取值
 
 |函数         |说明   |
 |-------------| -----|
@@ -47,7 +47,7 @@ BuiltinFunction
 |get(map, key)|同mapget|
 |getfield(str, n, separator)|以separator分隔str后取第n个元素|
 
-字符串
+### 字符串
 
 |函数         |说明   |
 |-------------| -----|
@@ -66,7 +66,7 @@ BuiltinFunction
 |concat(str1, str2)|连接两个字符串|
 |concattriple(str1, str2, str3)|连接三个字符串|
 
-数学
+### 数学
 
 |函数         |说明   |
 |-------------| -----|
@@ -78,7 +78,7 @@ BuiltinFunction
 |roud(expression)|按四舍五入求值|
 |rand()|取随机数|
 
-时间
+### 时间
 
 |函数         |说明   |
 |-------------| -----|
@@ -99,7 +99,7 @@ BuiltinFunction
 |dt()|同CurPeriodEndLong|
 
 
-other
+### other
 
 |函数         |说明   |
 |-------------| -----|
