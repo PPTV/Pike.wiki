@@ -72,11 +72,11 @@ pike examlpe:
 	withperiod 5m 
 	select  output(dt(outputctx())) as dt,
 	channelid,
-        count(1) as LogCount,
+    count(1) as LogCount,
 	count(distinct userid, ipvalue) as UV,
 	count(distinct if(StrIsNullOrEmpty(vvid), userid + channelid, vvid)) as VV,
-        accumulate('1h', count(1)) as LogCount_ThisHour，
-        accumulate('1h', linearcount(10000000, userid, ipvalue)) as UV_ThisHour
+    accumulate('1h', count(1)) as LogCount_ThisHour，
+    accumulate('1h', linearcount(10000000, userid, ipvalue)) as UV_ThisHour
 	accumulate('1h', linearcountEx(100, if(StrIsNullOrEmpty(vvid), userid + channelid, vvid))) as VV_ThisHour,
 	accumulate('1d', count(1)) as LogCount_ThisDay，
 	accumulate('1d', hyperloglogcount(5, userid, ipvalue)) as UV_ThisDay,
