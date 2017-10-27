@@ -109,7 +109,7 @@ Pike中HyperLogLog算法实现：
 
 [https://github.com/PPTV/Pike/blob/master/pike/src/main/java/com/pplive/pike/function/builtin/HyperLoglogCountState.java](https://github.com/PPTV/Pike/blob/master/pike/src/main/java/com/pplive/pike/function/builtin/HyperLoglogCountState.java)
 
-此实现同样copy自[stream-lib](https://github.com/addthis/stream-lib/blob/master/src/main/java/com/clearspring/analytics/stream/cardinality/HyperLogLog.java), 但代码相对稍微难理解，主要是使用[RegisterSet](https://github.com/addthis/stream-lib/blob/master/src/main/java/com/clearspring/analytics/stream/cardinality/RegisterSet.java)作为存储桶信息数据结构，RegisterSet中包含Int数组，为了竟可能节省空间，一个Int的32bit又被划分成了6个bucket,每个bucket占用5bit, bucket中存储的是hash value中去除计算bucket index的bit后第一个1出现的位置。
+此实现同样copy自[stream-lib](https://github.com/addthis/stream-lib/blob/master/src/main/java/com/clearspring/analytics/stream/cardinality/HyperLogLog.java), 但代码相对稍微难理解，主要是使用[RegisterSet](https://github.com/addthis/stream-lib/blob/master/src/main/java/com/clearspring/analytics/stream/cardinality/RegisterSet.java)作为存储桶信息数据结构，RegisterSet中包含Int数组，为了尽可能节省空间，一个Int的32bit又被划分成了6个bucket,每个bucket占用5bit, bucket中存储的是hash value中去除计算bucket index的bit后第一个1出现的位置。
 
 相较stream-lib的实现， Kylin老版本的实现中每个bucket占用1byte,存储范围更广，可能空间利用率没有那么高效，但代码却清晰易读多了，从注释可看出kylin实现参考了Presto。
 
